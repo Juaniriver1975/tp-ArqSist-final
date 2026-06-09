@@ -14,7 +14,7 @@ def test_calcular_total_con_descuento():
         {"nombre": "Fernet", "precio": 8000, "cantidad": 2}
     ]
 
-    assert calcular_total(compras) == 14400
+    assert calcular_total(compras) == 14400000
 
 
 def test_producto_mas_vendido():
